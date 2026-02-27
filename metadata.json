@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Remix: Earth Simulation",
+  "description": "A photorealistic 3D simulation of Earth using satellite imagery, featuring terrain displacement, dynamic clouds, and atmospheric scattering.",
+  "requestFramePermissions": []
+}
